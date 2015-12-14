@@ -12,6 +12,12 @@ Klassendiagramm (In Arbeit Judith)
 ## Datenhaltungen
 XML und Firebird
 ## Design-Pattern
+### Das Decorator Entwurfsmuster
+Der Zweck des Decorator-Musters ist es eine Klasse um Funktionalität zu erweitern ohne Unterklassen zu bilden und die öffentliche API der Klasse beizubehalten.
+
+### Implementation des Musters im Projekt
+In diesem Projekt wurde die Sortierung von Mitarbeitern und Projekten mit dem Decorator Entwurfsmuster umgesetzt. Als abstrakte Basisklasse erbt `AbstractBusinessLogicDecorator` von dem Interface `IBusinessLogic`. Diese Klasse erwartet in ihrem Konstruktor ein Objekt welches ebenfalls `IBusinessLogic` implementiert und es delegiert alle Aufrufe standardmäßig an dieses Objekt.
+Von dieser Basisklasse erbt nun wiederum der konkrete Decorator `SortedBusinessLogic`. `SortedBusinessLogic` überschreibt die Methoden `GetEmployees` und `GetProjects`. Zwar leitet es weiterhin die Aufrufe an das dekorierte Objekt weiter, aber es sortiert dessen Rückgabewerte bevor es diese ebenfalls an das aufrufende Objekt zurückgegeben werden.
 
 ## Schichtenkommunikation
 exemplarisches Sequenzdiagramm
