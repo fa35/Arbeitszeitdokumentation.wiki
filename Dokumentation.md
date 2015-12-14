@@ -21,3 +21,4 @@ Von dieser Basisklasse erbt nun wiederum der konkrete Decorator `SortedBusinessL
 
 ## Schichtenkommunikation
 exemplarisches Sequenzdiagramm
+![](https://github.com/fa35/Arbeitszeitdokumentation/blob/smallFixes/doc/sequence-diagram-GetEmployees.png)
