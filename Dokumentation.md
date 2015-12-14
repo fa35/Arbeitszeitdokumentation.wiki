@@ -1,5 +1,8 @@
 # Kontext
-3-Schichtenarchitektur, verwendetes Design-Pattern, Anwendungsproblem
+_0.5 - 1 Seite_
+Die Software wird in 3-Schichtenarchitektur implementiert um auf geänderte Anforderungen flexibel reagieren zu können. Ein Teil der Funktionalität der Fachkonzeptschicht wird mit Hilfe des "Dekorator" Design-Patterns umgesetzt.
+
+Der Kunde benötigt eine Software um die Arbeitszeiten der Mitarbeiter an bestimmten Projektn abzuspeichern und anzeigen zu lassen.
 
 # Produkt Arbeitsverwaltung
 ## Architektur
