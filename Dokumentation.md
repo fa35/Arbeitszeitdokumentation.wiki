@@ -1,12 +1,15 @@
 # Kontext
 _0.5 - 1 Seite_
+Das Drei-Schichten-Modell ist eine Software-Architektur, die drei unterschiedliche Schichten - die Schicht der Benutzeroberfläche, die Fachkonzeptschicht und eine Datenhaltungsschicht - unterscheidet.
+Die Schicht der Benutzeroberfläche bildet die Funktionalität einer grafischen Benutzeroberfläche ab. Die Aufgabe der Fachkonzeptschicht ist die Realisierung der eigentlichen fachlichen Anforderungen und der entsprechenden Schnittstelle, um auf die darunterliegende Datenhaltungsschicht zugreifen zu können. Die Datenhaltungsschicht trägt die Verantwortung für das Speichern und Laden der Daten.
+Die Fachkonzeptschicht und die Datenhaltungsschicht können nicht auf die Schicht der Benutzeroberfläche zugreifen. Keine der beiden Schichten hat explizites Wissen über die Benutzeroberfläche. 
 Die Software wird in 3-Schichtenarchitektur implementiert um auf geänderte Anforderungen flexibel reagieren zu können. Ein Teil der Funktionalität der Fachkonzeptschicht wird mit Hilfe des "Decorator" Design-Patterns umgesetzt.
 
 Der Kunde benötigt eine Software um die Arbeitszeiten der Mitarbeiter an bestimmten Projekten abzuspeichern und anzeigen zu lassen.
 
 # Produkt Arbeitsverwaltung
 ## Architektur
-Klassendiagramm (In Arbeit Judith)
+Klassendiagramm 
 ## User Interfaces
 2 Screenshots
 ## Datenhaltungen
