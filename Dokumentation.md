@@ -11,7 +11,9 @@ Der Kunde benötigt eine Software um die Arbeitszeiten der Mitarbeiter an bestim
 ## Architektur
 Klassendiagramm 
 ## User Interfaces
-2 Screenshots
+![](https://github.com/fa35/Arbeitszeitdokumentation/blob/master/doc/GUI.png)
+![](https://github.com/fa35/Arbeitszeitdokumentation/blob/master/doc/GUI2.png)
+![](https://github.com/fa35/Arbeitszeitdokumentation/blob/master/doc/TUI.png)
 ## Datenhaltungen
 XML und Firebird
 ## Design-Pattern
