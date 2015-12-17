@@ -9,7 +9,18 @@ Der Kunde benötigt eine Software um die Arbeitszeiten der Mitarbeiter an bestim
 
 # Produkt Arbeitsverwaltung
 ## Architektur
-Klassendiagramm 
+### Übersicht
+![](https://github.com/fa35/Arbeitszeitdokumentation/blob/master/doc/Klassendiagramm.png)
+
+### UI-Schicht
+![](https://github.com/fa35/Arbeitszeitdokumentation/blob/master/doc/Klassendiagramm_UI.png)
+
+### Fachkonzeptschicht
+![](https://github.com/fa35/Arbeitszeitdokumentation/blob/master/doc/Klassendiagramm_FK.png)
+
+### Datenhaltungsschicht
+![](https://github.com/fa35/Arbeitszeitdokumentation/blob/master/doc/Klassendiagramm_DH.png)
+
 ## User Interfaces
 ![](https://github.com/fa35/Arbeitszeitdokumentation/blob/master/doc/GUI.png)
 ![](https://github.com/fa35/Arbeitszeitdokumentation/blob/master/doc/GUI2.png)
