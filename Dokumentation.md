@@ -1,4 +1,5 @@
 # Arbeitszeitdokumentation
+Von Michael Große, Judith Neugebauer und Philipp Leschke
 ## Kontext
 ### 3-Schichten
 Das Drei-Schichten-Modell ist eine Software-Architektur, die drei unterschiedliche Schichten - die Schicht der Benutzeroberfläche, die Fachkonzeptschicht und eine Datenhaltungsschicht - unterscheidet.
