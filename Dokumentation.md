@@ -35,10 +35,12 @@ Der Kunde benötigt eine Software um die Arbeitszeiten der Mitarbeiter an bestim
 ![](https://github.com/fa35/Arbeitszeitdokumentation/blob/master/doc/TUI.png)
 
 ## Datenhaltungen
-XML und Firebird
+Die Datenhaltung ist auf SQL-Basis mit Firebird implementiert. Eine weitere XML-basierte Datenhaltung ist unfertig. Außerdem existiert noch die zu Beginn erstellte Klasse `MockStorage` welche das Interface `IStorage` ebenfalls vollständig implementiert, aber die Daten nicht persistent speichert, sonder nur im Arbeitsspeicher hält.
+
+
 ## Design-Pattern
 ### Das Decorator Entwurfsmuster
-Der Zweck des Decorator-Musters ist es eine Klasse um Funktionalität zu erweitern ohne Unterklassen zu bilden und die öffentliche API der Klasse beizubehalten.
+Der Zweck des Decorator-Musters ist es eine Klasse um Funktionalität zu erweitern ohne Unterklassen zu bilden und die öffentliche API der Klasse beizubehalten. Auf diese Art und Weise können voneinander unabhängige Funktionalitäten zu einer Klasse hinzugefügt werden ohne für jede Kombination Unterklassen bilden zu müssen.
 
 ### Implementation des Musters im Projekt
 In diesem Projekt wurde die Sortierung von Mitarbeitern und Projekten mit dem Decorator Entwurfsmuster umgesetzt. Als abstrakte Basisklasse erbt `AbstractBusinessLogicDecorator` von dem Interface `IBusinessLogic`. Diese Klasse erwartet in ihrem Konstruktor ein Objekt welches ebenfalls `IBusinessLogic` implementiert und es delegiert alle Aufrufe standardmäßig an dieses Objekt.
