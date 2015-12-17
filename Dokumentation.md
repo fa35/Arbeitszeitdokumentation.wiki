@@ -16,7 +16,7 @@ Ein verbreitetes Beispiel wäre ein Objekt des GUI welches um einen Rahmen und e
 ## Aufgabe der Software
 Der Kunde benötigt eine Software um die Arbeitszeiten der Mitarbeiter an bestimmten Projekten abzuspeichern und anzeigen zu lassen.
 
-# Produkt Arbeitsverwaltung
+# Produkt Arbeitszeitdokumentation
 ## Architektur
 ### Übersicht
 ![](https://github.com/fa35/Arbeitszeitdokumentation/blob/master/doc/Klassendiagramm.png)
