@@ -1,5 +1,5 @@
 # Kontext
-_0.5 - 1 Seite_
+
 Das Drei-Schichten-Modell ist eine Software-Architektur, die drei unterschiedliche Schichten - die Schicht der Benutzeroberfläche, die Fachkonzeptschicht und eine Datenhaltungsschicht - unterscheidet.
 Die Schicht der Benutzeroberfläche bildet die Funktionalität einer grafischen Benutzeroberfläche ab. Die Aufgabe der Fachkonzeptschicht ist die Realisierung der eigentlichen fachlichen Anforderungen und der entsprechenden Schnittstelle, um auf die darunterliegende Datenhaltungsschicht zugreifen zu können. Die Datenhaltungsschicht trägt die Verantwortung für das Speichern und Laden der Daten.
 Die Fachkonzeptschicht und die Datenhaltungsschicht können nicht auf die Schicht der Benutzeroberfläche zugreifen. Keine der beiden Schichten hat explizites Wissen über die Benutzeroberfläche. 
@@ -12,8 +12,11 @@ Der Kunde benötigt eine Software um die Arbeitszeiten der Mitarbeiter an bestim
 ### Übersicht
 ![](https://github.com/fa35/Arbeitszeitdokumentation/blob/master/doc/Klassendiagramm.png)
 
-### UI-Schicht
-![](https://github.com/fa35/Arbeitszeitdokumentation/blob/master/doc/Klassendiagramm_UI.png)
+### GUI
+![](https://github.com/fa35/Arbeitszeitdokumentation/blob/master/doc/Klassendiagramm_GUI.png)
+
+### TUI
+![](https://github.com/fa35/Arbeitszeitdokumentation/blob/master/doc/Klassendiagramm_TUI.png)
 
 ### Fachkonzeptschicht
 ![](https://github.com/fa35/Arbeitszeitdokumentation/blob/master/doc/Klassendiagramm_FK.png)
@@ -21,10 +24,14 @@ Der Kunde benötigt eine Software um die Arbeitszeiten der Mitarbeiter an bestim
 ### Datenhaltungsschicht
 ![](https://github.com/fa35/Arbeitszeitdokumentation/blob/master/doc/Klassendiagramm_DH.png)
 
+### Containerklassen und Main-Klasse:
+![](https://github.com/fa35/Arbeitszeitdokumentation/blob/master/doc/Klassendiagramm_extra.png)
+
 ## User Interfaces
 ![](https://github.com/fa35/Arbeitszeitdokumentation/blob/master/doc/GUI.png)
 ![](https://github.com/fa35/Arbeitszeitdokumentation/blob/master/doc/GUI2.png)
 ![](https://github.com/fa35/Arbeitszeitdokumentation/blob/master/doc/TUI.png)
+
 ## Datenhaltungen
 XML und Firebird
 ## Design-Pattern
