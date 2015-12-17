@@ -1,10 +1,12 @@
 # Kontext
-
+## 3-Schichten
 Das Drei-Schichten-Modell ist eine Software-Architektur, die drei unterschiedliche Schichten - die Schicht der Benutzeroberfläche, die Fachkonzeptschicht und eine Datenhaltungsschicht - unterscheidet.
-Die Schicht der Benutzeroberfläche bildet die Funktionalität einer grafischen Benutzeroberfläche ab. Die Aufgabe der Fachkonzeptschicht ist die Realisierung der eigentlichen fachlichen Anforderungen und der entsprechenden Schnittstelle, um auf die darunterliegende Datenhaltungsschicht zugreifen zu können. Die Datenhaltungsschicht trägt die Verantwortung für das Speichern und Laden der Daten.
-Die Fachkonzeptschicht und die Datenhaltungsschicht können nicht auf die Schicht der Benutzeroberfläche zugreifen. Keine der beiden Schichten hat explizites Wissen über die Benutzeroberfläche. 
+Die Schicht der Benutzeroberfläche bildet die Funktionalität einer grafischen oder textuellen Benutzeroberfläche ab. Auf dieser Schicht wäre auch die Implementation einer API denkbar. Die Aufgabe der Fachkonzeptschicht ist die Realisierung der eigentlichen fachlichen Anforderungen und der entsprechenden Schnittstelle, um auf die darunterliegende Datenhaltungsschicht zugreifen zu können. Die Datenhaltungsschicht trägt die Verantwortung für das Speichern und Laden der Daten.
+Die Schichten sind durch Interfaces lediglich lose gekoppelt.
+Die Fachkonzeptschicht und die Datenhaltungsschicht können also nicht auf die Schicht der Benutzeroberfläche zugreifen. Keine der beiden Schichten hat explizites Wissen über die Benutzeroberfläche. Umgekehrt hat das UI a priori kein spezifischens Wissen über die darunter liegenden Schichten.
 Die Software wird in 3-Schichtenarchitektur implementiert um auf geänderte Anforderungen flexibel reagieren zu können. Ein Teil der Funktionalität der Fachkonzeptschicht wird mit Hilfe des "Decorator" Design-Patterns umgesetzt.
 
+## Aufgabe der Software
 Der Kunde benötigt eine Software um die Arbeitszeiten der Mitarbeiter an bestimmten Projekten abzuspeichern und anzeigen zu lassen.
 
 # Produkt Arbeitsverwaltung
